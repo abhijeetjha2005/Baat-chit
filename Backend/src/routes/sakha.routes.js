@@ -4,8 +4,8 @@ const ai = require("../config/gemini");
 
 const router = express.Router();
 
-router.post("/",  async (req, res) => {
-    console.log("SAKHA REQUEST:", req.body);
+router.post("/", async (req, res) => {
+  console.log("SAKHA REQUEST:", req.body);
   try {
     const { message } = req.body;
 
@@ -16,7 +16,7 @@ router.post("/",  async (req, res) => {
     }
 
     const response = await ai.models.generateContent({
-      model: "gemini-3.7-flash",
+      model: "gemini-3.8-flash",
       contents: message,
     });
 
