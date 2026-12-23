@@ -66,3 +66,4 @@ app.use("/api/sakha", sakhaRoutes);
 app.use("/uploads", express.static("uploads"));
 
 module.exports = app;
+// xicO1cselHthhzHe
