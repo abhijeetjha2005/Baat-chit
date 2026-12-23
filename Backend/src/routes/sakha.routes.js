@@ -19,6 +19,11 @@ router.post("/", async (req, res) => {
       model: "gemini-3.8-flash",
       contents: message,
     });
+    if (error.status === 503) {
+  return res.status(503).json({
+    message: "Sakha is temporarily busy. Please try again shortly.",
+  });
+}
 
     res.json({
       reply: response.text,
