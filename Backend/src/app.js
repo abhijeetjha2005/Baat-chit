@@ -36,7 +36,7 @@ app.use(
 
       // Allow Vercel preview deployments
       if (
-        /^https:\/\/baat-chit-bcd1-[a-z0-9-]+\.vercel\.app$/.test(origin)
+        /^https:\/\/baat-chit-bcd1-[a-z0-9-]+-(abhijeetjha2005s-projects|other-account-slug)\.vercel\.app$/
       ) {
         return callback(null, true);
       }
